@@ -1,3 +1,3 @@
-> [[Wiki|Home]] ▸ **Tools**
+> [[Wiki|Home]] ▸ **Partner Roles**
 
-* [[Box Office]]
+* [[Box Office Associate]]
