@@ -27,4 +27,12 @@ For detailed operation of the door list, see [Door List: Check in Your Fans at t
 
 ## Box Office
 
-https://fracturedatlas.zendesk.com/hc/en-us/articles/115010187767-Box-Office-Sell-Tickets-at-the-Door
+In addition to a [door list](#door-list), each event has a virtual box office where tickets can be sold, comp'ed, or otherwise discounted. Sales transactions can be processed via cash, credit card, or cheque. The Tech Learning Collective always prefers cash as this avoids credit card transaction processing fees and other more complex financial instruments. This same box office is also used to collect financial contributions at free or by-donation events.
+
+Each sale must be associated with a person or company record in our system. People who have purchased tickets or have otherwise interacted with the Tech Learning Collective in the past will automatically be displayed as you begin to type their name in the required fields. Since names are not unique, if more than one name appears, please double-check that you are associating the sale with the correct record by opening the *People* view in another tab and comparing the results.
+
+Some people, especially those who choose to pay with cash, do not want to give out their legal information for personal or privacy reasons. This is perfectly acceptable! To accomodate this, either ask the purchaser for a pseudonym or else use the name "`Anonymous`" and any random email address ending with `.invalid`. For example, "`sdkfhdfs@dskdslfk.invalid`." (The `.invalid` suffix to an email address will be treated as a valid entry by the box office system but will short-circuit the sending of any real email sent to that address.)
+
+To process credit card sales, you will need to manually enter the card number on the box office's checkout screen unless you have a generic USB credit card reader. The card readers for properietary systems such as Stripe or Square are *not* guaranteed to work, but you are of course welcome to try!
+
+For further box office details, please refer to [Box Office: Sell Tickets at the Door](https://fracturedatlas.zendesk.com/hc/en-us/articles/115010187767-Box-Office-Sell-Tickets-at-the-Door).
