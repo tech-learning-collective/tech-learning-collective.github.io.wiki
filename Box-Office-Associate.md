@@ -1,4 +1,4 @@
-> [[Wiki|Home]] ▸ [[Tools]] ▸ **Box Office**
+> [[Wiki|Home]] ▸ [[Partner Roles]] ▸ **Box Office Associate**
 
 The Tech Learning Collective regularly partners with organizations that provide classroom or event space around New York City. For both free/by-donation events as well as paid events, we offer a complete ticketing and sales solution to partnering organizations. Certain members of the partnering organization are granted limited-time, restricted access to this system under their own user account so that they can perform basic event and ticketing operations such as checking in attendees, collecting door sales, and completing point-of-sale (POS) transactions.
 
