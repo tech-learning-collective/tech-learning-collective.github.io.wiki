@@ -19,6 +19,12 @@ For its box office functions, the Tech Learning Collective uses [*Artful.ly*](ht
 
 As a Box Office Associate, you will have access to the Tech Learning Collective's sales console where you can sell tickets, as well as event door lists, where you can check-in participants who have bought tickets. We use the door list for both paid and free events; at a free event, all ticket prices are $0.
 
+## Getting a Box Office Associate account
+
+To get a Box Office Associate's account with the Tech Learning Collective, please email your TLC contact person requesting one. (If you do not know who this is, either ask the person at your organization who has been liaising with the Tech Learning Collective, or refer to [the "Contact" page on the TLC's main Web site](https://techlearningcollective.com/contact/).) You must be invited by a TLC administrator in order to create and activate your Box Office Associate account.
+
+The invitation to become a Box Office Associate will arrive in your email inbox to the address from which you requested access. The email will contain a sign-up link. Click it and follow the on-screen instructions to create and activate your Box Office Associate account.
+
 ## Door List
 
 Each event has its own door list. You can request that the door list is emailed to you ahead of the event, download the door list as a PDF document ready to print, or load the Web-based version on your computing device. The door list provides an at-a-glance overview of the event's attendee capacity along with how full the event currently is.
