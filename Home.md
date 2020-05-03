@@ -30,9 +30,3 @@ To learn more about the Tech Learning Collective, read [the "About" page on our 
 ## How to Partner with the Tech Learning Collective
 
 We are always interested in learning about other like-minded groups who understand the need to leverage computer technologies for the benefit of their communities. Please start a conversation with us about your group, project, or needs by refering to the [Contact page on our main Web site](https://techlearningcollective.com/contact/).
-
-## Partner Roles
-
-Different tools are available to you based on how you have partnered with the Tech Learning Collective. The following list provides a starting point based on your role:
-
-* [[Box Office Associate]]: This role is open to people who want to staff the door at a Tech Learning Collective event.
