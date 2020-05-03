@@ -11,7 +11,6 @@ Welcome to the Tech Learning Collective (TLC) Wiki! This Web site provides our p
 1. [About the Tech Learning Collective](#about-the-tech-learning-collective)
 1. [Why Partner with the Tech Learning Collective?](#why-partner-with-the-tech-learning-collective)
 1. [How to Partner with the Tech Learning Collective](#how-to-partner-with-the-tech-learning-collective)
-1. [Partner Roles](#partner-roles)
 
 ## About the Tech Learning Collective
 
